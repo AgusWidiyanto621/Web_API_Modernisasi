@@ -1,0 +1,92 @@
+-- ============================================================
+-- docs/sql/2026-08-06__add_pemeriksaan_komitmen.sql
+--
+-- M_PEMERIKSAAN_KOMITMEN / M_PEMERIKSAAN_TIM / M_PEMERIKSAAN_KOMITMEN_ITEM —
+-- fitur "Pemeriksaan > Input Pemeriksaan dan Komitmen" (Web-Ui). Satu record
+-- pemeriksaan (M_PEMERIKSAAN_KOMITMEN) punya banyak anggota tim pemeriksa
+-- (M_PEMERIKSAAN_TIM) dan banyak baris komitmen auditee
+-- (M_PEMERIKSAAN_KOMITMEN_ITEM), masing-masing child table FK ke parent
+-- dengan ON DELETE CASCADE.
+--
+-- Repo ini TIDAK punya tooling migrasi EF/DDL otomatis (database-first,
+-- dikelola manual) — jalankan file ini MANUAL oleh DBA/operator (dev/test
+-- dulu, baru produksi). Cek dulu tabel belum ada:
+--   SELECT table_name FROM user_tables WHERE table_name LIKE 'M_PEMERIKSAAN%';
+--
+-- Kolom tanggal sengaja DATE (bukan TIMESTAMP) — EntityFramework Oracle
+-- provider di-set eksplisit (lihat OracleDbContext.OnModelCreating) untuk
+-- memetakan semua properti DateTime/DateTime? ke kolom DATE, karena
+-- Oracle.EntityFrameworkCore memetakan DateTime ke TIMESTAMP secara default
+-- dan itu throw InvalidCastException saat dibaca kembali.
+-- ============================================================
+
+BEGIN
+EXECUTE IMMEDIATE 'CREATE TABLE
+"M_PEMERIKSAAN_KOMITMEN" (
+    "ID" RAW(16) NOT NULL,
+    "NOMOR_PEMERIKSAAN" NUMBER(10) NOT NULL,
+    "BIDANG_ID" RAW(16),
+    "IKU_OUTCOME" NUMBER(1) NOT NULL,
+    "JENIS_AUDITEE_ID" RAW(16),
+    "AUDITEE_ID" RAW(16),
+    "OBJEK_PEMERIKSAAN_ID" RAW(16),
+    "POSISI_PEMERIKSAAN" DATE,
+    "DESKRIPSI_PEMERIKSAAN" NCLOB,
+    "DIVISI_ID" RAW(16),
+    "TGL_ENTRY_MEETING" DATE,
+    "DURASI_PEMERIKSAAN" NUMBER(10),
+    "TGL_EXIT_MEETING" DATE,
+    "STATUS" NVARCHAR2(50),
+    "DOKUMEN_NAMA" NVARCHAR2(500),
+    "TIDAK_MEMILIKI_KOMITMEN" NUMBER(1) NOT NULL,
+    "CREATED_BY" NVARCHAR2(200),
+    "CREATED_AT" DATE,
+    "MODIFIED_BY" NVARCHAR2(200),
+    "MODIFIED_AT" DATE,
+    CONSTRAINT "PK_M_PEMERIKSAAN_KOMITMEN" PRIMARY KEY ("ID")
+)';
+END;
+/
+
+BEGIN
+EXECUTE IMMEDIATE 'CREATE TABLE
+"M_PEMERIKSAAN_TIM" (
+    "ID" RAW(16) NOT NULL,
+    "PEMERIKSAAN_KOMITMEN_ID" RAW(16) NOT NULL,
+    "PEMERIKSA_ID" RAW(16),
+    "NIP" NVARCHAR2(50),
+    "NAMA_PEMERIKSA" NVARCHAR2(200),
+    "DEPARTEMEN" NVARCHAR2(200),
+    "JABATAN" NVARCHAR2(50),
+    CONSTRAINT "PK_M_PEMERIKSAAN_TIM" PRIMARY KEY ("ID"),
+    CONSTRAINT "FK_M_PEMERIKSAAN_TIM_KOMITMEN" FOREIGN KEY ("PEMERIKSAAN_KOMITMEN_ID")
+        REFERENCES "M_PEMERIKSAAN_KOMITMEN" ("ID") ON DELETE CASCADE
+)';
+END;
+/
+
+BEGIN
+EXECUTE IMMEDIATE 'CREATE TABLE
+"M_PEMERIKSAAN_KOMITMEN_ITEM" (
+    "ID" RAW(16) NOT NULL,
+    "PEMERIKSAAN_KOMITMEN_ID" RAW(16) NOT NULL,
+    "NAMA_KOMITMEN" NVARCHAR2(500),
+    "TARGET_SELESAI" DATE,
+    "STATUS" NVARCHAR2(50),
+    "TANGGAL_SELESAI" DATE,
+    "KETERANGAN" NCLOB,
+    CONSTRAINT "PK_M_PEMERIKSAAN_KOMITMEN_ITEM" PRIMARY KEY ("ID"),
+    CONSTRAINT "FK_M_PEMERIKSAAN_KOMITMEN_ITEM_KOMITMEN" FOREIGN KEY ("PEMERIKSAAN_KOMITMEN_ID")
+        REFERENCES "M_PEMERIKSAAN_KOMITMEN" ("ID") ON DELETE CASCADE
+)';
+END;
+/
+
+CREATE INDEX "IX_M_PEMERIKSAAN_TIM_KOMITMEN_ID" ON "M_PEMERIKSAAN_TIM" ("PEMERIKSAAN_KOMITMEN_ID")
+/
+
+CREATE INDEX "IX_M_PEMERIKSAAN_KOMITMEN_ITEM_KOMITMEN_ID" ON "M_PEMERIKSAAN_KOMITMEN_ITEM" ("PEMERIKSAAN_KOMITMEN_ID")
+/
+
+CREATE INDEX "IX_M_PEMERIKSAAN_KOMITMEN_AUDITEE_ID" ON "M_PEMERIKSAAN_KOMITMEN" ("AUDITEE_ID")
+/

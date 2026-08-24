@@ -1,0 +1,12 @@
+D:\Project PCI\BI-SSS-Modernisasi-Pemeriksaan-Microservice\Domain\Bi.Sss.Modernisasi.Pemeriksaan.Domain\bin\Release\net10.0\Bi.Sss.Modernisasi.Pemeriksaan.Domain.deps.json
+D:\Project PCI\BI-SSS-Modernisasi-Pemeriksaan-Microservice\Domain\Bi.Sss.Modernisasi.Pemeriksaan.Domain\bin\Release\net10.0\Bi.Sss.Modernisasi.Pemeriksaan.Domain.dll
+D:\Project PCI\BI-SSS-Modernisasi-Pemeriksaan-Microservice\Domain\Bi.Sss.Modernisasi.Pemeriksaan.Domain\bin\Release\net10.0\Bi.Sss.Modernisasi.Pemeriksaan.Domain.pdb
+D:\Project PCI\BI-SSS-Modernisasi-Pemeriksaan-Microservice\Domain\Bi.Sss.Modernisasi.Pemeriksaan.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Pemeriksaan.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project PCI\BI-SSS-Modernisasi-Pemeriksaan-Microservice\Domain\Bi.Sss.Modernisasi.Pemeriksaan.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Pemeriksaan.Domain.AssemblyInfoInputs.cache
+D:\Project PCI\BI-SSS-Modernisasi-Pemeriksaan-Microservice\Domain\Bi.Sss.Modernisasi.Pemeriksaan.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Pemeriksaan.Domain.AssemblyInfo.cs
+D:\Project PCI\BI-SSS-Modernisasi-Pemeriksaan-Microservice\Domain\Bi.Sss.Modernisasi.Pemeriksaan.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Pemeriksaan.Domain.csproj.CoreCompileInputs.cache
+D:\Project PCI\BI-SSS-Modernisasi-Pemeriksaan-Microservice\Domain\Bi.Sss.Modernisasi.Pemeriksaan.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Pemeriksaan.Domain.sourcelink.json
+D:\Project PCI\BI-SSS-Modernisasi-Pemeriksaan-Microservice\Domain\Bi.Sss.Modernisasi.Pemeriksaan.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Pemeriksaan.Domain.dll
+D:\Project PCI\BI-SSS-Modernisasi-Pemeriksaan-Microservice\Domain\Bi.Sss.Modernisasi.Pemeriksaan.Domain\obj\Release\net10.0\refint\Bi.Sss.Modernisasi.Pemeriksaan.Domain.dll
+D:\Project PCI\BI-SSS-Modernisasi-Pemeriksaan-Microservice\Domain\Bi.Sss.Modernisasi.Pemeriksaan.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Pemeriksaan.Domain.pdb
+D:\Project PCI\BI-SSS-Modernisasi-Pemeriksaan-Microservice\Domain\Bi.Sss.Modernisasi.Pemeriksaan.Domain\obj\Release\net10.0\ref\Bi.Sss.Modernisasi.Pemeriksaan.Domain.dll

@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/Application/">
+    <Project Path="Application/Bi.Sss.Modernisasi.Pemeriksaan.Application/Bi.Sss.Modernisasi.Pemeriksaan.Application.csproj" Id="070d4f6d-f5b5-42a9-bf5c-ce801c38426c" />
+  </Folder>
+  <Folder Name="/Domain/">
+    <Project Path="Domain/Bi.Sss.Modernisasi.Pemeriksaan.Domain/Bi.Sss.Modernisasi.Pemeriksaan.Domain.csproj" Id="f3ddc514-3bb6-4140-a78d-d0117d522732" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/Bi.Sss.Modernisasi.Pemeriksaan.Infrastructure/Bi.Sss.Modernisasi.Pemeriksaan.Infrastructure.csproj" Id="25fddf22-15a7-41e4-af2d-7643ef450ea9" />
+  </Folder>
+  <Folder Name="/Library/" />
+  <Folder Name="/Library/Common/">
+    <Project Path="../BI-SSS-Modernisasi-Library/Bi.Sss.Modernisasi.Library/Bi.Sss.Modernisasi.Library.csproj" />
+  </Folder>
+  <Folder Name="/Library/Model/">
+    <Project Path="../BI-SSS-Modernisasi-Library/Model/Bi.Sss.Modernisasi.Library.Model.Dtos/Bi.Sss.Modernisasi.Library.Model.Dtos.csproj" />
+    <Project Path="../BI-SSS-Modernisasi-Library/Model/Bi.Sss.Modernisasi.Library.Model/Bi.Sss.Modernisasi.Library.Model.csproj" />
+  </Folder>
+  <Folder Name="/Persistence/">
+    <Project Path="../BI-SSS-Modernisasi-Library/Repository/Bi.Sss.Modernisasi.DapperRepository/Bi.Sss.Modernisasi.DapperRepository.csproj" />
+    <Project Path="../BI-SSS-Modernisasi-Library/Repository/Bi.Sss.Modernisasi.EFRepository/Bi.Sss.Modernisasi.EFRepository.csproj" />
+  </Folder>
+  <Project Path="Bi.Sss.Modernisasi.Pemeriksaan.Microservice/Bi.Sss.Modernisasi.Pemeriksaan.Microservice.csproj" />
+</Solution>

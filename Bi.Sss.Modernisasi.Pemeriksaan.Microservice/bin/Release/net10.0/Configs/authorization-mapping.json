@@ -1,0 +1,49 @@
+{
+  "AuthorizationMapping": {
+    "EndpointAccessMap": {
+      "get": "Lihat",
+      "search": "Lihat",
+      "dropdown": "Lihat",
+      "get-by-id": "Lihat",
+      "get-all": "Lihat",
+      "get-pagination": "Lihat",
+      "history": "Lihat",
+      "create": "Tambah",
+      "update": "Ubah",
+      "start": "Submitter",
+      "submit": "Submitter",
+      "delete": "Hapus",
+      "approve": "Setuju",
+      "review": "Setuju",
+      "reject": "Reject",
+      "inapprove": "Reject",
+      "revisi": "Reject",
+      "export": "Cetak",
+      "download": "Cetak",
+      "upload": "Upload",
+      "groups": "Lihat",
+      "by-group": "Lihat",
+      "delete-group": "Hapus",
+      "update-type": "Ubah",
+      "all": "Lihat",
+      "by-risiko": "Lihat",
+      "activity": "Lihat"
+    },
+    "ControllerMenuMap": {
+      "Auditee": "/api/Auditee",
+      "Bidang": "/api/Bidang",
+      "UpdateKomitmen": "/api/UpdateKomitmen",
+      "DaftarKomitmenKpwdn": "/api/DaftarKomitmenKpwdn",
+      "DaftarPemeriksaan": "/api/DaftarPemeriksaan",
+      "KomitmenJatuhTempoDuaBulanKedepan": "/api/KomitmenJatuhTempoDuaBulanKedepan",
+      "KomitmenJatuhTempoTetapiBelumSelesaiKpwdn": "/api/KomitmenJatuhTempoTetapiBelumSelesaiKpwdn",
+      "KomitmenYangSelesai": "/api/KomitmenYangSelesai",
+      "KomitmenYangSelesaiDitindaklanjutiKpwdn": "/api/KomitmenYangSelesaiDitindaklanjutiKpwdn",
+      "ObjekPemeriksaan": "/api/ObjekPemeriksaan",
+      "Grafik": "/api/Grafik",
+      "PemeriksaanBelumSelesai": "/api/PemeriksaanBelumSelesai",
+      "PemeriksaanSelesaiKpwdn": "/api/PemeriksaanSelesaiKpwdn",
+      "RekapKomitmenTidakTerkaitIkuOnline": "/api/RekapKomitmenTidakTerkaitIkuOnline"
+    }
+  }
+}
