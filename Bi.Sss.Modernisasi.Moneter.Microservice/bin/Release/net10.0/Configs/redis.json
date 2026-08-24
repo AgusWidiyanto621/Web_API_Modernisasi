@@ -1,0 +1,7 @@
+{
+  "Redis": {
+    "IsUseRedis": true,
+    "ConnectionString": "10.28.224.62:6380",
+    "InstanceName": "Bi-Sss-Modernisasi:"
+  }
+}

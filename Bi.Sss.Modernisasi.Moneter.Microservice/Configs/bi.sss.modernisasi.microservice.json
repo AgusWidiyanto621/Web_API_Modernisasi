@@ -1,0 +1,26 @@
+{
+  "ConnectionStrings": {
+    //"OracleDbContext": "Data Source=(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=10.28.224.153)(PORT=1521))(CONNECT_DATA=(SID=ORCL)));User Id=BISSSG2;Password=Interface2012;",
+    "OracleDbContext": "Data Source=(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=10.28.224.125)(PORT=1522))(CONNECT_DATA=(SERVICE_NAME=BISSSG21)));User Id=BISSSG21;Password=BISSSG21_2026;",
+    "OracleDbStgContext": "Data Source=(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=10.28.224.62)(PORT=1521))(CONNECT_DATA=(SID=XEPDB1)));User Id=BISSSG2_STG;Password=BISSSG2_STG_123456;"
+  },
+  "JwtSettings": {
+    "SecretKey": "Q?S@UlU|z$4*(1S%vVdy#j{cvP0:Eq9B9z[b89a@E58}4Nf9H*Erg+/+@oP2nKDBkbOlDd]gw03@oQ)zKi/+=H",
+    "Issuer": "BI-SSS-Modernisasi-Issuer",
+    "Audience": "BI-SSS-Modernisasi-Audience",
+    "AccessTokenExpirationMinutes": 15,
+    "RefreshTokenExpirationDays": 7
+  },
+  "ApplicationLoggingSettings": {
+    "RetainedFileCountLimit": 1,
+    "RollOnFileSizeLimit": true,
+    "FileSizeLimitBytes": 10485760
+  },
+  "EtlConfig": {
+    "BaseUrl": "http://10.28.224.62:8100",
+    "ApiKey": "etl-dev-key"
+  },
+  "Tables": {
+    "SummaryULN": "DATA_ULN_01"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "JwtSettings": {
+    "SecretKey": "Q?S@UlU|z$4*(1S%vVdy#j{cvP0:Eq9B9z[b89a@E58}4Nf9H*Erg+/+@oP2nKDBkbOlDd]gw03@oQ)zKi/+=H",
+    "Issuer": "BI-SSS-Modernisasi-Issuer",
+    "Audience": "BI-SSS-Modernisasi-Audience",
+    "AccessTokenExpirationMinutes": 120,
+    "RefreshTokenExpirationDays": 7
+  }
+}

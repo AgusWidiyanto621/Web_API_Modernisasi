@@ -1,0 +1,13 @@
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\bin\Release\net10.0\Bi.Sss.Modernisasi.Moneter.Domain.deps.json
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\bin\Release\net10.0\Bi.Sss.Modernisasi.Moneter.Domain.dll
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\bin\Release\net10.0\Bi.Sss.Modernisasi.Moneter.Domain.pdb
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Moneter.Domain.csproj.AssemblyReference.cache
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Moneter.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Moneter.Domain.AssemblyInfoInputs.cache
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Moneter.Domain.AssemblyInfo.cs
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Moneter.Domain.csproj.CoreCompileInputs.cache
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Moneter.Domain.sourcelink.json
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Moneter.Domain.dll
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\obj\Release\net10.0\refint\Bi.Sss.Modernisasi.Moneter.Domain.dll
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\obj\Release\net10.0\Bi.Sss.Modernisasi.Moneter.Domain.pdb
+D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Domain\Bi.Sss.Modernisasi.Moneter.Domain\obj\Release\net10.0\ref\Bi.Sss.Modernisasi.Moneter.Domain.dll

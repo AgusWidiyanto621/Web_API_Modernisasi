@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+	 <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.9" />
+	 <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.9" />
+	 <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.9">
+		  <PrivateAssets>all</PrivateAssets>
+	</PackageReference>
+	 <PackageReference Include="Dapper" Version="2.1.79" />
+    <PackageReference Include="Mono.TextTemplating" Version="3.0.0" />
+    <PackageReference Include="Oracle.EntityFrameworkCore" Version="10.23.26200" />
+    <PackageReference Include="Oracle.ManagedDataAccess.Core" Version="23.26.200" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\BI-SSS-Modernisasi-Library\Repository\Bi.Sss.Modernisasi.EFRepository\Bi.Sss.Modernisasi.EFRepository.csproj" />
+    <ProjectReference Include="..\..\Domain\Bi.Sss.Modernisasi.Moneter.Domain\Bi.Sss.Modernisasi.Moneter.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

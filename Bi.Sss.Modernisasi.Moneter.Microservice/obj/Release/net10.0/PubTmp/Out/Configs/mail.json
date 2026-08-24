@@ -1,0 +1,11 @@
+{
+  "EmailSettings": {
+    "SmtpServer": "smtp.ethereal.email",
+    "Port": 587,
+    "SenderName": "Bi.Sss.Modernisasi.Moneter.Microservice",
+    "SenderEmail": "elaina.rath58@ethereal.email",
+    "Username": "elaina.rath58@ethereal.email",
+    "Password": "vF6QXQNZVH5cBXT3Sa",
+    "UseSSL": false
+  }
+}

@@ -1,0 +1,205 @@
+[
+  {
+    "ContainingType": "Program\u002B\u003C\u003Ec__DisplayClass0_0",
+    "Method": "\u003CMain\u003Eb__9",
+    "RelativePath": "",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Bi.Sss.Modernisasi.Moneter.Microservice.Controllers.EtlKewajibanJangkaPendekController",
+    "Method": "GetPaginationForm",
+    "RelativePath": "api/EtlKewajibanJangkaPendek/get-pagination-form",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sysFormTemplateId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "request",
+        "Type": "Bi.Sss.Modernisasi.Library.Model.Messages.Request.PagedRequestDynamicPObject",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bi.Sss.Modernisasi.Moneter.Microservice.Controllers.EtlKewajibanJangkaPendekController",
+    "Method": "GetTemplate",
+    "RelativePath": "api/EtlKewajibanJangkaPendek/get-template",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sysFormTemplateId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bi.Sss.Modernisasi.Moneter.Microservice.Controllers.EtlKewajibanJangkaPendekController",
+    "Method": "GetMenuTabs",
+    "RelativePath": "api/EtlKewajibanJangkaPendek/menu-tabs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "menuId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bi.Sss.Modernisasi.Moneter.Microservice.Controllers.EtlKewajibanJangkaPendekController",
+    "Method": "GetMenuTabsDebug",
+    "RelativePath": "api/EtlKewajibanJangkaPendek/menu-tabs-debug",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "menuId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bi.Sss.Modernisasi.Moneter.Microservice.Controllers.HelloController",
+    "Method": "Greetings",
+    "RelativePath": "api/Hello/greetings",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bi.Sss.Modernisasi.Moneter.Microservice.Controllers.HelloController",
+    "Method": "Ping",
+    "RelativePath": "api/Hello/ping",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bi.Sss.Modernisasi.Moneter.Microservice.Controllers.ProfileUlnController",
+    "Method": "GetDataGrid",
+    "RelativePath": "api/profile-uln/data-grid",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Bi.Sss.Modernisasi.Library.Model.Etl.DataGridPageRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bi.Sss.Modernisasi.Moneter.Microservice.Controllers.ProfileUlnController",
+    "Method": "GetMetaMappingData",
+    "RelativePath": "api/profile-uln/meta-mapping-data",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Bi.Sss.Modernisasi.Library.Model.Dtos.EtlMetadata.MetaMappingDataRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bi.Sss.Modernisasi.Moneter.Microservice.Controllers.ProfileUlnController",
+    "Method": "GetPivotData",
+    "RelativePath": "api/profile-uln/pivot-data",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Bi.Sss.Modernisasi.Library.Model.Dtos.EtlMetadata.PivotDataRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bi.Sss.Modernisasi.Moneter.Microservice.Controllers.SummaryUlnController",
+    "Method": "GetDataGrid",
+    "RelativePath": "api/summary-uln/data-grid",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Bi.Sss.Modernisasi.Library.Model.Etl.DataGridPageRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bi.Sss.Modernisasi.Moneter.Microservice.Controllers.SummaryUlnController",
+    "Method": "GetMetaMappingData",
+    "RelativePath": "api/summary-uln/meta-mapping-data",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Bi.Sss.Modernisasi.Library.Model.Dtos.EtlMetadata.MetaMappingDataRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bi.Sss.Modernisasi.Moneter.Microservice.Controllers.SummaryUlnController",
+    "Method": "GetPivotData",
+    "RelativePath": "api/summary-uln/pivot-data",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Bi.Sss.Modernisasi.Library.Model.Dtos.EtlMetadata.PivotDataRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

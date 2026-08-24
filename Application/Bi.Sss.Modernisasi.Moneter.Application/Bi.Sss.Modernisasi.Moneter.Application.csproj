@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\BI-SSS-Modernisasi-Library\Bi.Sss.Modernisasi.Library\Bi.Sss.Modernisasi.Library.csproj" />
+    <ProjectReference Include="..\..\..\BI-SSS-Modernisasi-Library\Model\Bi.Sss.Modernisasi.Library.Model.Dtos\Bi.Sss.Modernisasi.Library.Model.Dtos.csproj" />
+    <ProjectReference Include="..\..\..\BI-SSS-Modernisasi-Library\Model\Bi.Sss.Modernisasi.Library.Model\Bi.Sss.Modernisasi.Library.Model.csproj" />
+    <ProjectReference Include="..\..\..\BI-SSS-Modernisasi-Library\Repository\Bi.Sss.Modernisasi.EFRepository\Bi.Sss.Modernisasi.EFRepository.csproj" />
+    <ProjectReference Include="..\..\Domain\Bi.Sss.Modernisasi.Moneter.Domain\Bi.Sss.Modernisasi.Moneter.Domain.csproj" />
+    <ProjectReference Include="..\..\Infrastructure\Bi.Sss.Modernisasi.Moneter.Infrastructure\Bi.Sss.Modernisasi.Moneter.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

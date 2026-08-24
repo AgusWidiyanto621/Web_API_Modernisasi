@@ -1,0 +1,405 @@
+[2026-08-18 09:08:15 INF] Listening on port 27005
+[2026-08-18 09:08:19 INF] Starting Bi.Sss.Modernisasi.Moneter.Microservice version 1.0.0.0
+[2026-08-18 09:08:19 WRN] Overriding address(es) 'http://localhost:27005'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+[2026-08-18 09:08:20 INF] HTTP GET / responded 200 in 100.4661 ms
+[2026-08-18 09:08:22 INF] IP:127.0.0.1 Method:GET Path:/ Status:200
+[2026-08-18 09:08:22 INF] HTTP GET /favicon.ico responded 404 in 0.8173 ms
+[2026-08-18 09:08:22 INF] IP:127.0.0.1 Method:GET Path:/favicon.ico Status:404
+[2026-08-18 09:08:39 INF] HTTP GET /health responded 200 in 49.7697 ms
+[2026-08-18 09:14:23 INF] GetDataGridAsync called
+[2026-08-18 09:14:23 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 400 (Bad Request).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 400 (Bad Request).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 45
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 09:14:24 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 1618.1011 ms
+[2026-08-18 09:14:24 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 09:15:28 INF] GetDataGridAsync called
+[2026-08-18 09:15:29 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 404 (Not Found).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 45
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 09:15:29 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 554.5744 ms
+[2026-08-18 09:15:29 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 09:18:44 INF] GetDataGridAsync called
+[2026-08-18 09:18:54 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 404 (Not Found).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 45
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 09:18:54 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 45140.3116 ms
+[2026-08-18 09:18:54 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 09:19:35 INF] GetDataGridAsync called
+[2026-08-18 09:21:01 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 404 (Not Found).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 45
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 09:21:01 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 86316.0011 ms
+[2026-08-18 09:21:01 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 09:28:17 INF] GetDataGridAsync called
+[2026-08-18 09:30:21 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 404 (Not Found).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 45
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 09:30:22 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 124609.6538 ms
+[2026-08-18 09:30:22 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 09:31:17 INF] GetDataGridAsync called
+[2026-08-18 09:34:19 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 404 (Not Found).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 45
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 09:34:19 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 181941.8116 ms
+[2026-08-18 09:34:19 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 09:51:30 INF] Listening on port 27005
+[2026-08-18 09:51:32 INF] Starting Bi.Sss.Modernisasi.Moneter.Microservice version 1.0.0.0
+[2026-08-18 09:51:33 WRN] Overriding address(es) 'http://localhost:27005'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+[2026-08-18 09:51:34 INF] HTTP GET / responded 200 in 137.7279 ms
+[2026-08-18 09:51:35 INF] IP:127.0.0.1 Method:GET Path:/ Status:200
+[2026-08-18 10:11:25 INF] GetDataGridAsync called
+[2026-08-18 10:17:58 INF] Listening on port 27005
+[2026-08-18 10:18:01 INF] Starting Bi.Sss.Modernisasi.Moneter.Microservice version 1.0.0.0
+[2026-08-18 10:18:01 WRN] Overriding address(es) 'http://localhost:27005'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+[2026-08-18 10:18:02 INF] HTTP GET / responded 200 in 86.0802 ms
+[2026-08-18 10:18:03 INF] IP:127.0.0.1 Method:GET Path:/ Status:200
+[2026-08-18 10:18:18 INF] GetDataGridAsync called
+[2026-08-18 10:19:09 INF] Listening on port 27005
+[2026-08-18 10:19:12 INF] Starting Bi.Sss.Modernisasi.Moneter.Microservice version 1.0.0.0
+[2026-08-18 10:19:12 WRN] Overriding address(es) 'http://localhost:27005'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+[2026-08-18 10:19:13 INF] HTTP GET / responded 200 in 99.3034 ms
+[2026-08-18 10:19:14 INF] IP:127.0.0.1 Method:GET Path:/ Status:200
+[2026-08-18 10:19:30 INF] GetDataGridAsync called
+[2026-08-18 10:23:50 INF] Listening on port 27005
+[2026-08-18 10:23:53 INF] Starting Bi.Sss.Modernisasi.Moneter.Microservice version 1.0.0.0
+[2026-08-18 10:23:53 WRN] Overriding address(es) 'http://localhost:27005'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+[2026-08-18 10:23:54 INF] HTTP GET / responded 200 in 88.9916 ms
+[2026-08-18 10:23:55 INF] IP:127.0.0.1 Method:GET Path:/ Status:200
+[2026-08-18 10:24:04 INF] GetDataGridAsync called
+[2026-08-18 10:24:14 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 404 (Not Found).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 46
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 10:24:15 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 11383.2382 ms
+[2026-08-18 10:24:15 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 10:24:31 INF] GetDataGridAsync called
+[2026-08-18 10:24:58 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 404 (Not Found).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 46
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 10:24:58 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 26555.9351 ms
+[2026-08-18 10:24:58 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 10:26:24 INF] GetDataGridAsync called
+[2026-08-18 10:27:24 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 404 (Not Found).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 404 (Not Found).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 46
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 10:27:24 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 59771.2657 ms
+[2026-08-18 10:27:24 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 10:28:43 INF] Listening on port 27005
+[2026-08-18 10:28:46 INF] Starting Bi.Sss.Modernisasi.Moneter.Microservice version 1.0.0.0
+[2026-08-18 10:28:46 WRN] Overriding address(es) 'http://localhost:27005'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+[2026-08-18 10:28:47 INF] HTTP GET / responded 200 in 89.9008 ms
+[2026-08-18 10:28:48 INF] IP:127.0.0.1 Method:GET Path:/ Status:200
+[2026-08-18 10:28:58 INF] GetDataGridAsync called
+[2026-08-18 10:29:49 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 400 (Bad Request).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 400 (Bad Request).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 53
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 10:29:50 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 52200.0101 ms
+[2026-08-18 10:29:50 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 10:36:10 INF] GetDataGridAsync called
+[2026-08-18 10:36:34 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 400 (Bad Request).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 400 (Bad Request).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 53
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 10:36:34 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 23801.4988 ms
+[2026-08-18 10:36:34 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 10:36:41 INF] GetDataGridAsync called
+[2026-08-18 10:36:57 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 400 (Bad Request).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 400 (Bad Request).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 53
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 10:36:59 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 17385.0219 ms
+[2026-08-18 10:36:59 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 10:40:36 INF] GetDataGridAsync called
+[2026-08-18 10:42:12 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 400 (Bad Request).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 400 (Bad Request).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 53
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 10:42:12 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 96116.8542 ms
+[2026-08-18 10:42:12 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 10:44:44 INF] GetDataGridAsync called
+[2026-08-18 10:46:38 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 400 (Bad Request).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 400 (Bad Request).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 53
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 10:46:39 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 115576.0360 ms
+[2026-08-18 10:46:39 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 10:54:22 INF] Listening on port 27005
+[2026-08-18 10:54:25 INF] Starting Bi.Sss.Modernisasi.Moneter.Microservice version 1.0.0.0
+[2026-08-18 10:54:26 WRN] Overriding address(es) 'http://localhost:27005'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+[2026-08-18 10:54:27 INF] HTTP GET / responded 200 in 90.6163 ms
+[2026-08-18 10:54:28 INF] IP:127.0.0.1 Method:GET Path:/ Status:200
+[2026-08-18 10:56:03 INF] GetDataGridAsync called
+[2026-08-18 10:56:46 INF] GetDataGridAsync completed successfully
+[2026-08-18 10:56:46 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 43626.2820 ms
+[2026-08-18 10:56:46 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 10:57:58 INF] GetDataGridAsync called
+[2026-08-18 10:57:58 INF] GetDataGridAsync completed successfully
+[2026-08-18 10:57:58 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 379.1565 ms
+[2026-08-18 10:57:58 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 10:58:49 INF] GetDataGridAsync called
+[2026-08-18 10:58:50 INF] GetDataGridAsync completed successfully
+[2026-08-18 10:58:50 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 377.3108 ms
+[2026-08-18 10:58:50 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 11:02:32 INF] GetDataGridAsync called
+[2026-08-18 11:02:33 INF] GetDataGridAsync completed successfully
+[2026-08-18 11:02:33 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 472.2556 ms
+[2026-08-18 11:02:33 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 11:03:21 INF] GetDataGridAsync called
+[2026-08-18 11:03:22 INF] GetDataGridAsync completed successfully
+[2026-08-18 11:03:22 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 307.9929 ms
+[2026-08-18 11:03:22 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 11:04:31 INF] GetDataGridAsync called
+[2026-08-18 11:04:31 INF] GetDataGridAsync completed successfully
+[2026-08-18 11:04:31 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 403.2672 ms
+[2026-08-18 11:04:31 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 11:21:25 INF] GetDataGridAsync called
+[2026-08-18 11:21:26 INF] GetDataGridAsync completed successfully
+[2026-08-18 11:21:26 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 771.7511 ms
+[2026-08-18 11:21:26 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 11:25:17 INF] GetDataGridAsync called
+[2026-08-18 11:25:17 INF] GetDataGridAsync completed successfully
+[2026-08-18 11:25:17 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 407.0663 ms
+[2026-08-18 11:25:17 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 11:25:57 INF] GetDataGridAsync called
+[2026-08-18 11:25:58 INF] GetDataGridAsync completed successfully
+[2026-08-18 11:25:58 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 339.8471 ms
+[2026-08-18 11:25:58 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 11:26:45 INF] GetDataGridAsync called
+[2026-08-18 11:26:45 INF] GetDataGridAsync completed successfully
+[2026-08-18 11:26:45 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 333.1977 ms
+[2026-08-18 11:26:46 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 11:27:32 INF] GetDataGridAsync called
+[2026-08-18 11:27:32 INF] GetDataGridAsync completed successfully
+[2026-08-18 11:27:33 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 443.6618 ms
+[2026-08-18 11:27:33 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 11:32:48 INF] GetDataGridAsync called
+[2026-08-18 11:32:48 INF] GetDataGridAsync completed successfully
+[2026-08-18 11:32:48 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 397.9018 ms
+[2026-08-18 11:32:48 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 13:21:29 INF] GetDataGridAsync called
+[2026-08-18 13:21:29 INF] GetDataGridAsync completed successfully
+[2026-08-18 13:21:51 ERR] 2026-08-18 13:21:51.324534 ThreadID:14  (ERROR)   OracleRelationalCommand.ExecuteReaderAsync() :  Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-12570: TNS:packet reader failure
+https://docs.oracle.com/error-help/db/ora-12570/
+ ---> OracleInternal.Network.NetworkException (0x80004005): ORA-12570: TNS:packet reader failure
+https://docs.oracle.com/error-help/db/ora-12570/
+ ---> System.Net.Sockets.SocketException (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask`1.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at OracleInternal.Network.ReaderStream.asyncRead(OraBuf OB)
+   at OracleInternal.Network.ReaderStream.asyncRead(OraBuf OB)
+   at OracleInternal.TTC.OraBufReader.GetDataFromNetworkAsync(Boolean bAsync)
+   at OracleInternal.TTC.OraBufReader.ReadAsync(Boolean bAsync, Boolean bIgnoreData)
+   at OracleInternal.TTC.MarshallingEngine.UnmarshalUB1Async(Boolean bAsync, Boolean bIgnoreData)
+   at OracleInternal.TTC.TTCExecuteSql.ReceiveExecuteResponseAsync(Accessor[] bindAccessors, Boolean bHasReturningParams, SqlStatementType statementType, Int64 noOfRowsFetchedLastTime, Int64 noOfRowsToFetch, Int32 longFetchSize, Int64 clientInitialLOBFetchSize, Int64 initialLOBFetchSize, Int64 initialJSONFetchSize, Int64[] scnFromExecution, Boolean bAllInputBinds, Int32 arrayBindCount, Boolean bDefineDone, RER_RefAndOutParamArgCtx refOutArgCtx, Boolean bReadSqlId, Boolean bLOBArrayFetchRequired, Boolean bAsync)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.<>c.<ExecuteDbDataReaderAsync>b__232_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleRelationalCommandBuilderFactory.OracleRelationalCommandBuilder.OracleRelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+[2026-08-18 13:21:51 ERR] Failed executing DbCommand (21,345ms) [Parameters=[:p0='488669c5-7047-4bbf-a5f6-82a5c860ad3a' (DbType = Binary), :p1='GetDataGrid' (Size = 2000), :p2='SummaryUln' (Size = 2000), :p3='System' (Size = 2000), :p4='2026-08-18T06:21:29.9712795Z' (Nullable = true) (DbType = DateTime), :p5='User test1 Melihat daftar pada Summary Uln' (Size = 2000), :p6='test1@gmail.com' (Size = 2000), :p7='127.0.0.1' (Size = 2000), :p8='2a787225-e62d-4149-aa8a-a8da60143f2b' (Nullable = true) (DbType = Binary), :p9='127.0.0.1' (Size = 2000), :p10='POST' (Size = 2000), :p11='{"jobId":"ULN_JK_PENDEK","formCode":"","target":"PHYSICAL","page":1,"pageSize":10,"sortBy":null,"sortDesc":true,"filters":{"PERIODISASI":"Bulanan","POSISI_AWAL":"2025-01-01","POSISI_AKHIR":"2025-12-31"}}' (Size = 2000), :p12='{"Data":{"KodeError":"SUCCESS","Message":null,"Data":{"Columns":[{"FieldKey":"sandi_npwp_pelaku","Label":"SANDI NPWP PELAKU","FieldType":"text","IsPrimaryKey":true,"NumberFormat":null,"DateFormat":null,"Children":[]},{"FieldKey":"nama_korporasi","Label":"NAMA KORPORASI","FieldType":"text","IsPrimaryKey":false,"NumberFormat":null,"DateFormat":null,"Children":[]},{"FieldKey":"periode_bulan","Label":"PERIODE BULAN","FieldType":"date","IsPrimaryKey":false,"NumberFormat":null,"DateFormat":null,"Children":[]}],"Items":[{"SANDI_NPWP_PELAKU":"010000000050000","NAMA_KORPORASI":"PT AMMAN MINERAL INTERNASIONAL TBK","PERIODE_BULAN":202605.0,"LOADED_AT":"2026-08-11T04:24:24.646588"},{"SANDI_NPWP_PELAKU":"010000000049000","NAMA_KORPORASI":"PT MERDEKA COPPER GOLD TBK","PERIODE_BULAN":202605.0,"LOADED_AT":"2026-08-11T04:24:24.646588"},{"SANDI_NPWP_PELAKU":"010000000048000","NAMA_KORPORASI":"PT SAMATOR INDO GAS TBK","PERIODE_BULAN":202605.0,"LOADED_AT":"2026-08-11T04:24:24.646588"},{"SANDI_NPWP_PELAKU":"010000000047000","NAMA_KORPORASI":"PT MISTRAL INDONESIA OPERATIONAL","PERIODE_BULAN":202605.0,"LOADED_AT":"2026-08-11T04:24:24.646588"},{"SANDI_NPWP_PELAKU":"010000000046000","NAMA_KORPORASI":"PT SILOAM INTERNATIONAL HOSPITALS TBK","PERIODE_BULAN":202605.0,"LOADED_AT":"2026-08-11T04:24:24.646588"},{"SANDI_NPWP_PELAKU":"010000000045000","NAMA_KORPORASI":"PT INDOMARCO PRISMATA","PERIODE_BULAN":202605.0,"LOADED_AT":"2026-08-11T04:24:24.646588"},{"SANDI_NPWP_PELAKU":"010000000044000","NAMA_KORPORASI":"PT SUMBER ALFARIA TRIJAYA TBK","PERIODE_BULAN":202605.0,"LOADED_AT":"2026-08-11T04:24:24.646588"},{"SANDI_NPWP_PELAKU":"010000000043000","NAMA_KORPORASI":"PT ACE HARDWARE INDONESIA TBK","PERIODE_BULAN":202605.0,"LOADED_AT":"2026-08-11T04:24:24.646588"},{"SANDI_NPWP_PELAKU":"010000000042000","NAMA_KORPORASI":"PT MITRA ADIPER Perkasa TBK","PERIODE_BULAN":202605.0,"LOADED_AT":"2026-08-11T04:24:24.646588"},{"SANDI_NPWP_PELAKU":"010000000041000","NAMA_KORPORASI":"PT AKR CORPORINDO TBK","PERIODE_BULAN":202605.0,"LOADED_AT":"2026-08-11T04:24:24.646588"}],"TotalCount":50,"Page":1,"PageSize":10,"TotalPages":5}},"Status":"Success","HttpStatusCode":200,"ResponseCode":"SUCCESS","Message":"Success","ResponseTime":"2026-08-18T13:21:29.9709864+07:00"}', :p13='0HNNSRHIQQV0K:00000001' (Size = 2000), :p14='200' (Nullable = true), :p15='2026-08-18T06:21:29.9712800Z' (DbType = DateTime), :p16='test1' (Size = 2000)], CommandType='"Text"', CommandTimeout='0']
+DECLARE
+
+
+BEGIN
+
+INSERT INTO "BISSSG2"."M_LOG_PENGGUNA" ("ID", "ACTION", "CONTROLLER", "CREATED_BY", "CREATED_DATE", "DETAIL_AKTIFITAS", "EMAIL", "HOST", "ID_PENGGUNA", "IP_ADDRESS", "METHOD", "NEW_DATA", "OLD_DATA", "REQUEST_ID", "STATUS_CODE", "TIMESTAMP", "USERNAME")
+VALUES (:p0, :p1, :p2, :p3, :p4, :p5, :p6, :p7, :p8, :p9, :p10, :p11, :p12, :p13, :p14, :p15, :p16);
+
+END;
+[2026-08-18 13:21:56 ERR] 2026-08-18 13:21:56.726942 ThreadID:14  (ERROR)   OracleExecutionStrategy.ExecuteAsync() :  Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-12570: TNS:packet reader failure
+https://docs.oracle.com/error-help/db/ora-12570/
+ ---> OracleInternal.Network.NetworkException (0x80004005): ORA-12570: TNS:packet reader failure
+https://docs.oracle.com/error-help/db/ora-12570/
+ ---> System.Net.Sockets.SocketException (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask`1.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at OracleInternal.Network.ReaderStream.asyncRead(OraBuf OB)
+   at OracleInternal.Network.ReaderStream.asyncRead(OraBuf OB)
+   at OracleInternal.TTC.OraBufReader.GetDataFromNetworkAsync(Boolean bAsync)
+   at OracleInternal.TTC.OraBufReader.ReadAsync(Boolean bAsync, Boolean bIgnoreData)
+   at OracleInternal.TTC.MarshallingEngine.UnmarshalUB1Async(Boolean bAsync, Boolean bIgnoreData)
+   at OracleInternal.TTC.TTCExecuteSql.ReceiveExecuteResponseAsync(Accessor[] bindAccessors, Boolean bHasReturningParams, SqlStatementType statementType, Int64 noOfRowsFetchedLastTime, Int64 noOfRowsToFetch, Int32 longFetchSize, Int64 clientInitialLOBFetchSize, Int64 initialLOBFetchSize, Int64 initialJSONFetchSize, Int64[] scnFromExecution, Boolean bAllInputBinds, Int32 arrayBindCount, Boolean bDefineDone, RER_RefAndOutParamArgCtx refOutArgCtx, Boolean bReadSqlId, Boolean bLOBArrayFetchRequired, Boolean bAsync)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.<>c.<ExecuteDbDataReaderAsync>b__232_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleRelationalCommandBuilderFactory.OracleRelationalCommandBuilder.OracleRelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleRelationalCommandBuilderFactory.OracleRelationalCommandBuilder.OracleRelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleRelationalCommandBuilderFactory.OracleRelationalCommandBuilder.OracleRelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Oracle.EntityFrameworkCore.Update.Internal.OracleModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+[2026-08-18 13:21:57 ERR] An exception occurred in the database while saving changes for context type 'Bi.Sss.Modernisasi.Moneter.Infrastructure.Data.OracleDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-12570: TNS:packet reader failure
+https://docs.oracle.com/error-help/db/ora-12570/
+ ---> OracleInternal.Network.NetworkException (0x80004005): ORA-12570: TNS:packet reader failure
+https://docs.oracle.com/error-help/db/ora-12570/
+ ---> System.Net.Sockets.SocketException (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask`1.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at OracleInternal.Network.ReaderStream.asyncRead(OraBuf OB)
+   at OracleInternal.Network.ReaderStream.asyncRead(OraBuf OB)
+   at OracleInternal.TTC.OraBufReader.GetDataFromNetworkAsync(Boolean bAsync)
+   at OracleInternal.TTC.OraBufReader.ReadAsync(Boolean bAsync, Boolean bIgnoreData)
+   at OracleInternal.TTC.MarshallingEngine.UnmarshalUB1Async(Boolean bAsync, Boolean bIgnoreData)
+   at OracleInternal.TTC.TTCExecuteSql.ReceiveExecuteResponseAsync(Accessor[] bindAccessors, Boolean bHasReturningParams, SqlStatementType statementType, Int64 noOfRowsFetchedLastTime, Int64 noOfRowsToFetch, Int32 longFetchSize, Int64 clientInitialLOBFetchSize, Int64 initialLOBFetchSize, Int64 initialJSONFetchSize, Int64[] scnFromExecution, Boolean bAllInputBinds, Int32 arrayBindCount, Boolean bDefineDone, RER_RefAndOutParamArgCtx refOutArgCtx, Boolean bReadSqlId, Boolean bLOBArrayFetchRequired, Boolean bAsync)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.<>c.<ExecuteDbDataReaderAsync>b__232_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleRelationalCommandBuilderFactory.OracleRelationalCommandBuilder.OracleRelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleRelationalCommandBuilderFactory.OracleRelationalCommandBuilder.OracleRelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleRelationalCommandBuilderFactory.OracleRelationalCommandBuilder.OracleRelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Oracle.EntityFrameworkCore.Update.Internal.OracleModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-12570: TNS:packet reader failure
+https://docs.oracle.com/error-help/db/ora-12570/
+ ---> OracleInternal.Network.NetworkException (0x80004005): ORA-12570: TNS:packet reader failure
+https://docs.oracle.com/error-help/db/ora-12570/
+ ---> System.Net.Sockets.SocketException (10060): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Threading.Tasks.ValueTask`1.ValueTaskSourceAsTask.<>c.<.cctor>b__4_0(Object state)
+--- End of stack trace from previous location ---
+   at OracleInternal.Network.ReaderStream.asyncRead(OraBuf OB)
+   at OracleInternal.Network.ReaderStream.asyncRead(OraBuf OB)
+   at OracleInternal.TTC.OraBufReader.GetDataFromNetworkAsync(Boolean bAsync)
+   at OracleInternal.TTC.OraBufReader.ReadAsync(Boolean bAsync, Boolean bIgnoreData)
+   at OracleInternal.TTC.MarshallingEngine.UnmarshalUB1Async(Boolean bAsync, Boolean bIgnoreData)
+   at OracleInternal.TTC.TTCExecuteSql.ReceiveExecuteResponseAsync(Accessor[] bindAccessors, Boolean bHasReturningParams, SqlStatementType statementType, Int64 noOfRowsFetchedLastTime, Int64 noOfRowsToFetch, Int32 longFetchSize, Int64 clientInitialLOBFetchSize, Int64 initialLOBFetchSize, Int64 initialJSONFetchSize, Int64[] scnFromExecution, Boolean bAllInputBinds, Int32 arrayBindCount, Boolean bDefineDone, RER_RefAndOutParamArgCtx refOutArgCtx, Boolean bReadSqlId, Boolean bLOBArrayFetchRequired, Boolean bAsync)
+   at Oracle.ManagedDataAccess.Client.OracleCommand.<>c.<ExecuteDbDataReaderAsync>b__232_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleRelationalCommandBuilderFactory.OracleRelationalCommandBuilder.OracleRelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleRelationalCommandBuilderFactory.OracleRelationalCommandBuilder.OracleRelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleRelationalCommandBuilderFactory.OracleRelationalCommandBuilder.OracleRelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Oracle.EntityFrameworkCore.Update.Internal.OracleModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Oracle.EntityFrameworkCore.Storage.Internal.OracleExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+[2026-08-18 13:21:57 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 27787.1802 ms
+[2026-08-18 13:21:57 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 13:25:36 INF] GetDataGridAsync called
+[2026-08-18 13:25:37 INF] GetDataGridAsync completed successfully
+[2026-08-18 13:25:37 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 298.4476 ms
+[2026-08-18 13:25:37 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 13:26:54 INF] Listening on port 27005
+[2026-08-18 13:26:58 INF] Starting Bi.Sss.Modernisasi.Moneter.Microservice version 1.0.0.0
+[2026-08-18 13:26:59 WRN] Overriding address(es) 'http://localhost:27005'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+[2026-08-18 13:27:01 INF] HTTP GET / responded 200 in 118.2900 ms
+[2026-08-18 13:27:02 INF] IP:127.0.0.1 Method:GET Path:/ Status:200
+[2026-08-18 13:27:02 INF] HTTP GET /favicon.ico responded 404 in 1.4965 ms
+[2026-08-18 13:27:02 INF] IP:127.0.0.1 Method:GET Path:/favicon.ico Status:404
+[2026-08-18 13:27:45 INF] GetDataGridAsync called
+[2026-08-18 13:27:45 INF] GetDataGridAsync completed successfully
+[2026-08-18 13:27:46 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 1919.9755 ms
+[2026-08-18 13:27:47 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 13:29:34 INF] GetDataGridAsync called
+[2026-08-18 13:29:34 INF] GetDataGridAsync completed successfully
+[2026-08-18 13:29:34 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 330.0261 ms
+[2026-08-18 13:29:34 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 17:11:37 INF] Listening on port 27005
+[2026-08-18 17:11:42 INF] Starting Bi.Sss.Modernisasi.Moneter.Microservice version 1.0.0.0
+[2026-08-18 17:11:43 WRN] Overriding address(es) 'http://localhost:27005'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+[2026-08-18 17:11:44 INF] HTTP GET /health responded 200 in 391.6938 ms
+[2026-08-18 17:11:45 INF] HTTP GET / responded 200 in 5.2576 ms
+[2026-08-18 17:11:46 INF] IP:127.0.0.1 Method:GET Path:/ Status:200
+[2026-08-18 17:11:46 INF] HTTP GET /favicon.ico responded 404 in 6.7911 ms
+[2026-08-18 17:11:47 INF] IP:127.0.0.1 Method:GET Path:/favicon.ico Status:404
+[2026-08-18 17:11:54 INF] HTTP GET /health responded 200 in 1.8594 ms
+[2026-08-18 17:12:04 INF] HTTP GET /health responded 200 in 0.7717 ms
+[2026-08-18 17:13:51 INF] GetDataGridAsync called
+[2026-08-18 17:13:51 INF] GetDataGridAsync called
+[2026-08-18 17:13:51 INF] GetDataGridAsync called
+[2026-08-18 17:13:52 ERR] HTTP request error in GetDataGridAsync: Response status code does not indicate success: 400 (Bad Request).
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 400 (Bad Request).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at Bi.Sss.Modernisasi.Moneter.Application.SharedService.ApiEtlService.PostEtlAsync[TRequest,TResponse](String url, TRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\SharedService\ApiEtlService.cs:line 59
+   at Bi.Sss.Modernisasi.Moneter.Application.Services.Implements.SummaryULNService.GetDataGridAsync(DataGridPageRequest request) in D:\Project PCI\BI-SSS-Modernisasi-Moneter-Microservice\Application\Bi.Sss.Modernisasi.Moneter.Application\Services\Implements\SummaryULNService.cs:line 489
+[2026-08-18 17:13:52 INF] GetDataGridAsync completed successfully
+[2026-08-18 17:13:52 INF] GetDataGridAsync completed successfully
+[2026-08-18 17:13:53 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 2516.8457 ms
+[2026-08-18 17:13:53 ERR] HTTP POST /api/summary-uln/data-grid responded 500 in 2516.7702 ms
+[2026-08-18 17:13:53 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 2114.8449 ms
+[2026-08-18 17:13:53 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 17:13:53 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:500
+[2026-08-18 17:13:53 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 17:14:22 INF] GetDataGridAsync called
+[2026-08-18 17:14:23 INF] GetDataGridAsync completed successfully
+[2026-08-18 17:14:23 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 462.5896 ms
+[2026-08-18 17:14:23 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200
+[2026-08-18 17:18:37 INF] GetDataGridAsync called
+[2026-08-18 17:18:42 INF] GetDataGridAsync completed successfully
+[2026-08-18 17:18:42 INF] HTTP POST /api/summary-uln/data-grid responded 200 in 5671.7889 ms
+[2026-08-18 17:18:42 INF] IP:127.0.0.1 Method:POST Path:/api/summary-uln/data-grid Status:200

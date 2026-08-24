@@ -1,0 +1,15 @@
+{
+  "LdapSettings": {
+    "Server": "LDAP://dc1adds01.corp.bi.go.id",
+    "Port": 389,
+    "AuthenticationTypes": "Secure, FastBind",
+    "UseSsl": false,
+    "BaseDn": "DC=company,DC=local",
+    "BindDn": "CN=ldap-reader,OU=ServiceAccounts,DC=company,DC=local",
+    "BindPassword": "password",
+    "SearchBy": "mail",
+    "LdapUserDedicated": "chandra.budi",
+    "LdapUserPasswordDedicated": "", // password email atau pc
+    "UpnRealm": ""
+  }
+}
